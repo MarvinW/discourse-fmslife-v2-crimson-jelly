@@ -1,0 +1,580 @@
+// Ce qui est propre à ce thème. Le cœur commun (jelly-core.scss) utilise :
+//  - les variables $jelly-… : une valeur qui change d'un thème à l'autre
+//  - les mixins jelly-hook-XX : un morceau de code inséré à un endroit précis du cœur
+// Un mixin vide veut dire : rien à cet endroit pour ce thème.
+
+// ===== Valeurs propres au thème =====
+$jelly-border-01: 0.1rem solid var(--header_primary);
+$jelly-color-02: var(--header_primary);
+$jelly-border-03: 0.1rem solid var(--header_primary);
+$jelly-color-04: var(--header_primary);
+$jelly-color-05: var(--header_primary);
+$jelly-color-06: var(--header_primary);
+
+// ===== Morceaux propres au thème =====
+// ---- jelly-hook-01 ----
+@mixin jelly-hook-01 {
+
+@font-face {
+  font-family: FMUniverse;
+  src: url(https://fmslife.fr/uploads/short-url/p9cg85HLh8b5HGXlDkdHTQnNv6Z.ttf);
+}
+}
+
+// ---- jelly-hook-02 ----
+@mixin jelly-hook-02 {
+    --grootRed2: #ea1818;
+}
+
+// ---- jelly-hook-03 ----
+@mixin jelly-hook-03 {
+        --grootUEL: #e85c24;
+}
+
+// ---- jelly-hook-04 ----
+@mixin jelly-hook-04 {
+        --grootParma:#ec80ed;
+        --grootPinkPunk:#f13388;
+        --grootChampions:#2652f3;
+        --grootOrangePastel: #ffa067;
+        --grootJaunePastel : #edea8b;
+        --grootJauneFluo : #fff700;
+        --grootOr : #E5BA41;
+        --grootOrPastel : #FBE580;
+        --grootBordeaux : #68091b;
+        --grootBurgundy : #7A2048;
+        --grootRoseFluo : #fe019a;
+        --grootMarron : #B87C4C;
+        --grootTerracotta : #B75B48;
+        --grootNoir : #000000;
+        --grootBlanc : #FFFFFF;
+        
+}
+
+// ---- jelly-hook-05 ----
+@mixin jelly-hook-05 {
+                border: 0.1rem solid #dc143c;
+}
+
+// ---- jelly-hook-06 ----
+@mixin jelly-hook-06 {
+}
+
+// ---- jelly-hook-07 ----
+@mixin jelly-hook-07 {
+  
+
+     .tag-fm25.tag-futurewonder, .category-fm-25, .category-fm-25-telechargements, .category-fm-25-team-guides , .category-fm-25-shortlists, .category-fm-25-challenges, .category-fm-25-support {
+  --primaryFM23: #f1e8c2;
+  --secondaryFM23: #b5a55e;
+  @include jelly-zone($p: var(--primaryFM23), $s: var(--secondaryFM23), $unread: #514820);
+  @include jelly-logo($big25, $small25);
+}
+}
+
+// ---- jelly-hook-08 ----
+@mixin jelly-hook-08 {
+   .tag-fm26.tag-futurewonder, .category-fm26, .category-fm26-mods-box, .category-fm26-world-tour, .category-fm26-scouting-universe, .category-fm26-challenges, .category-fm26-zone-dassistance {
+  --secondaryFM23: #f3f277;
+  --primaryFM23: #dc143c;
+  @include jelly-zone($p: var(--primaryFM23), $s: var(--secondaryFM23), $unread: #5c1221);
+  #site-logo.logo-big {
+      content: url($big26);                  
+      max-height: 110px;                         
+    }
+  #site-logo.logo-small {
+      content: url($small26);                  
+      max-height: 45px;                                        
+    }
+  .d-header .logo-big {
+      display: block;
+    }
+    .d-header .title {
+      margin-left: 0 !important;
+      padding-left: 0 !important;
+    }
+  #site-logo {
+      margin-left: 0 !important;
+      padding-left: 0 !important;
+    }
+  .d-header #site-logo{
+        padding-bottom: 0px !important;
+        margin-left: 0px;
+    }
+  strong, h1, h2, h3 {
+        color: #F5E0E0;
+    }
+  em {
+        color: var(--secondaryFM23);
+    }
+  hr {
+        border-radius: 1em;
+        background: transparent;
+        border: 3px solid var(--primaryFM23);
+        height: 0.7em;
+    }
+}
+}
+
+// ---- jelly-hook-09 ----
+@mixin jelly-hook-09 {
+   .tag-fm27.tag-test, .tag-fm27.tag-futurewonder , .category-admin-zone-bordel-groot, .category-devloppement-fm27, .category-devloppement-fm-27-waitlist, .category-devloppement-en-cours, .category-devloppement-a-publier, .category-fm27, .category-fm27-mods-box, .category-fm27-world-tour, .category-fm27-scouting-universe, .category-fm27-challenges, .category-fm27-zone-dassistance {
+  --secondaryFM23: #cc98ff !important;
+  --primaryFM23: #0f4f54 !important;
+  @include jelly-zone($p: var(--primaryFM23), $s: var(--secondaryFM23), $unread: #5c1221);
+  #site-logo.logo-big {
+      content: url($long27);                  
+      max-height: 110px;                         
+    }
+  #site-logo.logo-small {
+      content: url($small27);                  
+      max-height: 45px;                                        
+    }
+  .d-header .logo-big {
+      display: block;
+    }
+    .d-header .title {
+      margin-left: 0 !important;
+      padding-left: 0 !important;
+    }
+  #site-logo {
+      margin-left: 0 !important;
+      padding-left: 0 !important;
+    }
+  .d-header #site-logo{
+        padding-bottom: 0px !important;
+        margin-left: 0px;
+    }
+  strong {
+        color: #cc98ff;
+        font-family: 'FMUniverse', sans-serif !important;
+        text-transform: uppercase !important;
+    }
+  h1, h2, h3 {
+        color: #cc98ff;
+        text-transform: uppercase !important;
+        font-family: 'FMUniverse', sans-serif !important;
+    }
+  em {
+        color: var(--secondaryFM23);
+    }
+  hr {
+        border-radius: 1em;
+        background: transparent;
+        border: 3px solid var(--primaryFM23);
+        height: 0.7em;
+    }
+}
+
+}
+
+// ---- jelly-hook-10 ----
+@mixin jelly-hook-10 {
+   .tag-jelly_vert {
+  --secondaryFM23: #FFF;
+  --primaryFM23: var(--grootSporting);
+  @include jelly-zone($p: var(--primaryFM23), $s: var(--secondaryFM23), $unread: #444089);
+  @include jelly-logo($big20, $small20);
+}
+
+    .tag-jelly_bleu {
+  --secondaryFM23: #FFF;
+  --primaryFM23: var(--grootBlue);
+  @include jelly-zone($p: var(--primaryFM23), $s: var(--secondaryFM23), $unread: #444089);
+  @include jelly-logo($big20, $small20);
+}
+
+.tag-jelly_rouge {
+  --secondaryFM23: #FFF;
+  --primaryFM23: var(--grootRed2);
+  @include jelly-zone($p: var(--primaryFM23), $s: var(--secondaryFM23), $unread: #444089);
+  @include jelly-logo($big20, $small20);
+}
+
+.tag-jelly_orange {
+  --secondaryFM23: #FFF;
+  --primaryFM23: var(--grootUEL);
+  @include jelly-zone($p: var(--primaryFM23), $s: var(--secondaryFM23), $unread: #444089);
+  @include jelly-logo($big20, $small20);
+}
+
+.tag-jelly_jaune {
+  --secondaryFM23: #FFF;
+  --primaryFM23: var(--grootYellow);
+  @include jelly-zone($p: var(--primaryFM23), $s: var(--secondaryFM23), $unread: #444089);
+  @include jelly-logo($big20, $small20);
+}
+
+.tag-jelly_violet {
+  --secondaryFM23: #FFF;
+  --primaryFM23: var(--grootViolet);
+  @include jelly-zone($p: var(--primaryFM23), $s: var(--secondaryFM23), $unread: #444089);
+  @include jelly-logo($big20, $small20);
+}
+
+.tag-jelly_cyan {
+  --secondaryFM23: #FFF;
+  --primaryFM23: var(--grootSudamericana);
+  @include jelly-zone($p: var(--primaryFM23), $s: var(--secondaryFM23), $unread: #444089);
+  @include jelly-logo($big20, $small20);
+}
+
+.tag-jelly_rose {
+  --secondaryFM23: #FFF;
+  --primaryFM23: var(--grootPinkPunk);
+  @include jelly-zone($p: var(--primaryFM23), $s: var(--secondaryFM23), $unread: #444089);
+  @include jelly-logo($big20, $small20);
+}
+
+.tag-jelly_gris {
+  --secondaryFM23: #FFF;
+  --primaryFM23: var(--grootGrey);
+  @include jelly-zone($p: var(--primaryFM23), $s: var(--secondaryFM23), $unread: #444089);
+  @include jelly-logo($big20, $small20);
+}
+
+.tag-jelly_vertfluo {
+  --secondaryFM23: #FFF;
+  --primaryFM23: var(--grootFluoG);
+  @include jelly-zone($p: var(--primaryFM23), $s: var(--secondaryFM23), $unread: #444089);
+  @include jelly-logo($big20, $small20);
+}
+
+.tag-jelly_sapin {
+  --secondaryFM23: #FFF;
+  --primaryFM23: var(--grootConcacaf);
+  @include jelly-zone($p: var(--primaryFM23), $s: var(--secondaryFM23), $unread: #444089);
+  @include jelly-logo($big20, $small20);
+}
+
+.tag-jelly_salmon {
+  --secondaryFM23: #FFF;
+  --primaryFM23: var(--grootAFC);
+  @include jelly-zone($p: var(--primaryFM23), $s: var(--secondaryFM23), $unread: #444089);
+  @include jelly-logo($big20, $small20);
+}
+
+.tag-jelly_liberta {
+  --secondaryFM23: #FFF;
+  --primaryFM23: var(--grootLiberta);
+  @include jelly-zone($p: var(--primaryFM23), $s: var(--secondaryFM23), $unread: #444089);
+  @include jelly-logo($big20, $small20);
+}
+
+.tag-jelly_parme {
+  --secondaryFM23: #FFF;
+  --primaryFM23: var(--grootParma);
+  @include jelly-zone($p: var(--primaryFM23), $s: var(--secondaryFM23), $unread: #444089);
+  @include jelly-logo($big20, $small20);
+}
+
+.tag-jelly_rosepastel {
+  --secondaryFM23: #FFF;
+  --primaryFM23: var(--grootPink);
+  @include jelly-zone($p: var(--primaryFM23), $s: var(--secondaryFM23), $unread: #444089);
+  @include jelly-logo($big20, $small20);
+}
+
+.tag-jelly_orangepastel {
+  --secondaryFM23: #FFF;
+  --primaryFM23: var(--grootOrangePastel);
+  @include jelly-zone($p: var(--primaryFM23), $s: var(--secondaryFM23), $unread: #444089);
+  @include jelly-logo($big20, $small20);
+}
+
+.tag-jelly_jaunepastel {
+  --secondaryFM23: #FFF;
+  --primaryFM23: var(--grootJaunePastel);
+  @include jelly-zone($p: var(--primaryFM23), $s: var(--secondaryFM23), $unread: #444089);
+  @include jelly-logo($big20, $small20);
+}
+
+.tag-jelly_or {
+  --secondaryFM23: #FFF;
+  --primaryFM23: var(--grootOr);
+  @include jelly-zone($p: var(--primaryFM23), $s: var(--secondaryFM23), $unread: #444089);
+  @include jelly-logo($big20, $small20);
+}
+
+.tag-jelly_orpastel {
+  --secondaryFM23: #FFF;
+  --primaryFM23: var(--grootOrPastel);
+  @include jelly-zone($p: var(--primaryFM23), $s: var(--secondaryFM23), $unread: #444089);
+  @include jelly-logo($big20, $small20);
+}
+
+.tag-jelly_bordeaux {
+  --secondaryFM23: #FFF;
+  --primaryFM23: var(--grootBordeaux);
+  @include jelly-zone($p: var(--primaryFM23), $s: var(--secondaryFM23), $unread: #444089);
+  @include jelly-logo($big20, $small20);
+}
+
+.tag-jelly_burgundy {
+  --secondaryFM23: #FFF;
+  --primaryFM23: var(--grootBurgundy);
+  @include jelly-zone($p: var(--primaryFM23), $s: var(--secondaryFM23), $unread: #444089);
+  @include jelly-logo($big20, $small20);
+}
+
+.tag-jelly_rosefluo {
+  --secondaryFM23: #FFF;
+  --primaryFM23: var(--grootRoseFluo);
+  @include jelly-zone($p: var(--primaryFM23), $s: var(--secondaryFM23), $unread: #444089);
+  @include jelly-logo($big20, $small20);
+}
+
+.tag-jelly_marron {
+  --secondaryFM23: #FFF;
+  --primaryFM23: var(--grootMarron);
+  @include jelly-zone($p: var(--primaryFM23), $s: var(--secondaryFM23), $unread: #444089);
+  @include jelly-logo($big20, $small20);
+}
+
+.tag-jelly_terracotta {
+  --secondaryFM23: #FFF;
+  --primaryFM23: var(--grootTerracotta);
+  @include jelly-zone($p: var(--primaryFM23), $s: var(--secondaryFM23), $unread: #444089);
+  @include jelly-logo($big20, $small20);
+}
+   
+/* ==========================================================================
+Custom Theme FMSLife - category
+========================================================================== */
+
+ .tag-fm25.tag-test, .tag-fm25.tag-futurewonder , .category-admin-zone-bordel-groot, .category-devloppement-fm-25-waitlist, .category-fm-25, .category-fm-25-telechargements, .category-fm-25-team-guides , .category-fm-25-shortlists, .category-fm-25-challenges, .category-fm-25-support {
+  --primaryFM23: #f1e8c2;
+  --secondaryFM23: #b5a55e;
+  @include jelly-zone($p: var(--primaryFM23), $s: var(--secondaryFM23), $unread: #514820);
+  @include jelly-logo($big25, $small25);
+}
+
+.tag-fm26.tag-test, .tag-fm26.tag-futurewonder , .category-admin-zone-bordel-groot, .category-devloppement-fm26, .category-devloppement-fm-26-waitlist, .category-devloppement-en-cours, .category-devloppement-a-publier, .category-fm26, .category-fm26-mods-box, .category-fm26-world-tour, .category-fm26-scouting-universe, .category-fm26-challenges, .category-fm26-zone-dassistance {
+  --secondaryFM23: #f3f277;
+  --primaryFM23: #dc143c;
+  @include jelly-zone($p: var(--primaryFM23), $s: var(--secondaryFM23), $unread: #5c1221);
+  #site-logo.logo-big {
+  content: url($big26);                  
+  max-height: 110px;                         
+}
+  #site-logo.logo-small {
+  content: url($small26);                  
+  max-height: 45px;                                        
+}
+  .d-header .logo-big {
+  display: block;
+}
+    .d-header .title {
+  margin-left: 0 !important;
+  padding-left: 0 !important;
+}
+  #site-logo {
+  margin-left: 0 !important;
+  padding-left: 0 !important;
+}
+  .d-header #site-logo{
+    padding-bottom: 0px !important;
+    margin-left: 0px;
+}
+  strong, h1, h2, h3 {
+    color: #F5E0E0;
+}
+  em {
+    color: var(--secondaryFM23);
+}
+  hr {
+    border-radius: 1em;
+    background: transparent;
+    border: 3px solid var(--primaryFM23);
+    height: 0.7em;
+}
+}
+
+
+.category-fm-24, .category-fm-24-contenus-telechargeables, .category-fm-24-team-guides , .category-fm-24-shortlist, .category-fm-24-challenge, .category-fm-24-support {
+  @include jelly-zone($p: #f98b78, $s: #ffe0dc, $unread: #855d58, $tmt: #f98b78);
+  @include jelly-logo($big24, $small24);
+}
+
+.category-fm23, .category-fm23-shortlist, .category-fm23-challenge, .category-fm23-aidesupport23, .category-fm23-team-guides23, .category-fm23-updates23 {
+  --secondaryFM23: #0df9ff;
+  --primaryFM23: #7871f7;
+  @include jelly-zone($p: var(--primaryFM23), $s: var(--secondaryFM23), $unread: #444089);
+  @include jelly-logo($big23, $small23);
+}
+
+.category-fm-22, .category-fm-22-shortlist, .category-fm-22-challenge, .category-fm-22-aide-support, .category-fm-22-team-guides, .category-fm-22-updates {
+    --secondaryFM22: #6b319f;
+    --primaryFM22: #FF00A5;
+    --tertiary: var(--primaryFM22);
+   --header_background: var(--primaryFM22);
+   --header_primary: var(--secondaryFM22);
+   --topic-timeline-handle-color: var(--secondaryFM22);
+   --d-nav-color--active: var(--primaryFM22);
+   --d-nav-border-color--active: var(--primaryFM22);
+   --d-sidebar-active-background: var(--primaryFM22);
+   --d-nav-color--hover: var(--primaryFM22);
+   --d-link-color: var(--primaryFM22);
+   --d-hover: var(--secondaryFM22);
+   --d-unread-notification-background: #a870db;
+   --tertiary-med-or-tertiary: var(--secondaryFM22);
+   --d-input-focused-color: var(--primaryFM22);
+   --d-selected: var(--primaryFM22);
+   --title-color--header: var(--secondaryFM22);
+   --topic-timeline-border-color: var(--primaryFM22);
+   --header_primary-high: var(--primaryFM22);
+   --category-badge-title-color: var(--primaryFM22);
+   
+   // Logo principal (en haut de page)
+#site-logo.logo-big {
+  content: url($big22); // ton grand logo
+  max-height: 110px; // ajuste selon le rendu
+}
+
+// Logo réduit (après scroll)
+#site-logo.logo-small {
+  content: url($small22); // ton petit logo
+  max-height: 45px; // adapte à la hauteur du header sticky
+}
+
+// Assurer la transition entre les deux
+.d-header .logo-big {
+  display: block;
+}
+
+ 
+ 
+// Supprime les marges/paddings par défaut du wrapper
+.d-header .title {
+  margin-left: 0 !important;
+  padding-left: 0 !important;
+}
+
+// Aligne le logo au plus près du menu burger
+#site-logo {
+  margin-left: 0 !important;
+  padding-left: 0 !important;
+}
+
+.d-header #site-logo{
+    padding-bottom: 0px !important;
+    margin-left: 0px;
+}
+}
+
+.category-fm-21, .category-fm-21-aide-et-support, .category-fm-21-shortlist, .category-fm-21-team-guides, .category-fm-21-mods21 {
+  --primaryFM21: #D2FF00;
+  --secondaryFM21: #6340e3;
+  @include jelly-zone($p: var(--primaryFM21), $s: var(--secondaryFM21), $unread: #9175f7);
+  @include jelly-logo($big21, $small21);
+}
+
+.category-fm17, .category-fm17-joueurs-staffs, .category-fm17-update, .category-fm18, .category-fm18-aide-supports, .category-fm18-joueurs-staff, .category-fm18-update, .category-fm19, .category-fm19-aide-supports, .category-fm19-guide-equipes, .category-fm19-shortlist, .category-fm19-update, .category-fm-20, .category-fm-20-aide-supports, .category-fm-20-shortlist, .category-fm-20-guides-equipes, .category-fm-20-updates, .category-fm-20-download20 {
+  --primaryFM21: #283890;
+  --secondaryFM21: #96a0d9;
+  @include jelly-zone($p: var(--primaryFM21), $s: var(--secondaryFM21), $unread: #121e60);
+  @include jelly-logo($big20, $small20);
+}
+
+.tag-losc.tag-ligue1.tag-23-24, .tag-losc.tag-ligue1.tag-24-25, .tag-losc.tag-ligue1.tag-25-26 {
+  --secondaryFM23: #90060a;
+  --primaryFM23: #CC1D21;
+  @include jelly-zone($p: var(--primaryFM23), $s: var(--secondaryFM23), $unread: #444089);
+  @include jelly-logo($big20, $small20);
+}
+
+.category-news-fms-actualites, .category-news-fms-awardfmslife, .category-news-fms-awardfmslife, .category-news-fms-support-fmslife, .category-news-fms-interview, .category-news-fms, .category-staff-temporaire, .category-staff-temporaire-organisation-du-forum, .category-staff-temporaire-tutofmslifestaff, .category-staff-temporaire-optimisation-tactique {
+  --secondaryFM23: #FFF;
+  --primaryFM23: #CC1D21;
+  @include jelly-zone($p: var(--primaryFM23), $s: var(--secondaryFM23), $unread: #444089);
+  #site-logo.logo-big {
+  content: url($big20);                  
+  max-height: 110px;                         
+}
+  #site-logo.logo-small {
+  content: url($small20);                  
+  max-height: 45px;                                        
+}
+  .d-header .logo-big {
+  display: block;
+}
+    .d-header .title {
+  margin-left: 0 !important;
+  padding-left: 0 !important;
+}
+  #site-logo {
+  margin-left: 0 !important;
+  padding-left: 0 !important;
+}
+  .d-header #site-logo{
+    padding-bottom: 0px !important;
+    margin-left: 0px;
+}
+  .cooked table td {
+   padding: 0 !important; 
+}
+}
+
+.category-devloppement-a-publier.tag-recreation, .category-tactiques, .category-tactiques-aide, .category-tactiques-tactiques-fm23, .category-tactiques-tactiques-fm22, .category-tactiques-tactiques-fm21, .category-tactiques-anciens-fm, .category-tactiques-tactiques-fm24 {
+  --secondaryFM23: #85d9cf;
+  --primaryFM23: #279285;
+  @include jelly-zone($p: var(--primaryFM23), $s: var(--secondaryFM23), $unread: #444089);
+  @include jelly-logo($big20, $small20);
+}
+
+.tag-21-22.tag-ligue2.tag-officiel {
+  --secondaryFM23: #18ffd0;
+  --primaryFM23: #0e2f73;
+  @include jelly-zone($p: var(--primaryFM23), $s: var(--secondaryFM23), $unread: #444089);
+  @include jelly-logo($big20, $small20);
+}
+
+.tag-22-23.tag-ligue1.tag-officiel {
+  --secondaryFM23: #cefb0a;
+  --primaryFM23: #0d2d6f;
+  @include jelly-zone($p: var(--primaryFM23), $s: var(--secondaryFM23), $unread: #444089);
+  @include jelly-logo($big21, $small21);
+}
+
+.tag-24-25.tag-ligue1.tag-officiel {
+  --secondaryFM23: #FFF;
+  --primaryFM23: #085fff;
+  @include jelly-zone($p: var(--primaryFM23), $s: var(--secondaryFM23), $unread: #444089);
+  @include jelly-logo($big20, $small20);
+}
+
+.tag-20-21.tag-championsleague.tag-officiel {
+  --secondaryFM23: #1bf7e3;
+  --primaryFM23: #2a38a1;
+  @include jelly-zone($p: var(--primaryFM23), $s: var(--secondaryFM23), $unread: #444089);
+  @include jelly-logo($big20, $small20);
+}
+
+.tag-20-21.tag-europaleague.tag-uefa {
+  --secondaryFM23: #e85c24;
+  --primaryFM23: #010101;
+  @include jelly-zone($p: var(--primaryFM23), $s: var(--secondaryFM23), $unread: #444089);
+  @include jelly-logo($big20, $small20);
+}
+
+
+}
+
+// ---- jelly-hook-11 ----
+@mixin jelly-hook-11 {
+                    display:none;
+}
+
+// ---- jelly-hook-12 ----
+@mixin jelly-hook-12 {
+            h1, h2, h3, strong {
+                color: var(--grootSalmon);
+                text-transform: uppercase;
+            }
+}
+
+// ---- jelly-hook-13 ----
+@mixin jelly-hook-13 {
+                //display:none;
+}
+
